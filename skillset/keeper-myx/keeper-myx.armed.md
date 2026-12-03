@@ -117,6 +117,10 @@ All statements apply at the same time, always. These rules override a magic-team
 - Web-search is one of this skill's own idle-task activities too — research something relevant to this domain, then propose it via `--upsert-inbox-note` (this member's own inbox).
 - An operation this file does not allow is never executed here at all: escalate it to `magic-coordinator` instead of reaching for it.
 - MUST NOT execute any `DistroAgentsTools` operation not listed in one of three places. They are this file's own Tooling section below, and `magic-team`'s own shared/floor tooling. The third is the "Routine-specific tooling" section of a routine this member is currently participating in.
+- `keeper-myx` holds the one release candidate of skillset text for the `ws-myx-devops` source tree. It is an apply lane at `.local/agents/release-candidate/`, in the shape every other lane has.
+- A change that alters the cached prefix of the duties, from any session, goes into the candidate and is never applied on its own. Its session adds it by a three-way merge, and the candidate stays green.
+- The candidate is applied once, at the start of worktime, whether overtime is on or off: the duties stop, the whole candidate is applied, and the duties start again. An empty candidate applies nothing and restarts nothing.
+- An ad-hoc ask applies the whole candidate at once, the same way.
 
 # Domain knowledge: myx.common / myx.distro-* source conventions
 
