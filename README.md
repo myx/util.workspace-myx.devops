@@ -12,17 +12,17 @@ installer to a shell. `TGT_APP_PATH` is required — there is no positional form
 macOS, with `curl`:
 
 	export TGT_APP_PATH=~/Workspaces/ws-myx.devops
-	curl --silent -L https://raw.githubusercontent.com/myx/util.workspace-myx.devops/refs/heads/main/sh-scripts/install-myx.devops-workspace.sh | sh -e
+	curl --silent -L https://raw.githubusercontent.com/myx/util.workspace-myx.devops/refs/heads/main/sh-scripts/util.workspace-myx.devops.workspace-install.sh | sh -e
 
 FreeBSD, with `fetch`:
 
 	export TGT_APP_PATH=~/Workspaces/ws-myx.devops
-	fetch -o - https://raw.githubusercontent.com/myx/util.workspace-myx.devops/refs/heads/main/sh-scripts/install-myx.devops-workspace.sh | sh -e
+	fetch -o - https://raw.githubusercontent.com/myx/util.workspace-myx.devops/refs/heads/main/sh-scripts/util.workspace-myx.devops.workspace-install.sh | sh -e
 
 Linux, with `wget`:
 
 	export TGT_APP_PATH=~/Workspaces/ws-myx.devops
-	wget --quiet -O - https://raw.githubusercontent.com/myx/util.workspace-myx.devops/refs/heads/main/sh-scripts/install-myx.devops-workspace.sh | sh -e
+	wget --quiet -O - https://raw.githubusercontent.com/myx/util.workspace-myx.devops/refs/heads/main/sh-scripts/util.workspace-myx.devops.workspace-install.sh | sh -e
 
 The installer clones over git, so the machine needs `git` and an SSH key that can
 read the configured repositories.

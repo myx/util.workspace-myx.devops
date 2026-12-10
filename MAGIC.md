@@ -6,7 +6,7 @@ work on the family at all. Each package's own `MAGIC.md` carries its own interna
 
 ## Where things live
 
-- `sh-scripts/install-myx.devops-workspace.sh` is the installer. It holds the workspace config inline and passes it to `myx.distro-.local`'s `workspace-install.sh` with `--force --git-clone --config-stdin`.
+- `sh-scripts/util.workspace-myx.devops.workspace-install.sh` is the installer. It holds the workspace config inline and passes it to `myx.distro-.local`'s `workspace-install.sh` with `--force --git-clone --config-stdin`.
 - That config names only `source` directives. It sets `MDLT_CONSOLE_ORIGIN` to `source`, so the consoles run the tools from this workspace's own `source/` tree.
 - The repositories pulled by `source-prepare-pull` are listed in a file that `project.inf` names in its `distro-image-sync:...:list:` declaration.
 
