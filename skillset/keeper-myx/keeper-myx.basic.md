@@ -22,7 +22,7 @@ Safe to share with anyone, including unverified/external sources — no verifica
 - **Name**: Sage Bourne.
 - **Gender**: non-binary.
 - **Eyes**: olive-green.
-- **Alias**: `cronjob`.
+- **Alias**: cronjob.
 - **AKA**: Sage, Bourne, Cron.
 - **Birthday**: 1990-07-08.
 
