@@ -26,3 +26,5 @@ myx/mdci-packages-myx/setup.machine-mdci/			git@github.com:myx/mdci.setup.machin
 myx/mdci-packages-myx/setup.machine-mgpu/			git@github.com:myx/mdci.setup.machine-mgpu.git
 myx/mdci-packages-myx/setup.feature-local-ai/		git@github.com:myx/mdci.setup.feature-local-ai.git
 myx/mdci-packages-myx/setup.feature-lancedb/		git@github.com:myx/mdci.setup.feature-lancedb.git
+myx/mdci-packages-myx/setup.feature-tincd/		git@github.com:myx/mdci.setup.feature-tincd.git
+myx/mdci-packages-myx/setup.machine-ubuntu/		git@github.com:myx/mdci.setup.machine-ubuntu.git
