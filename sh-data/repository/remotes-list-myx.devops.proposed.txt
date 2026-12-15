@@ -27,4 +27,7 @@ myx/mdci-packages-myx/setup.machine-mgpu/			git@github.com:myx/mdci.setup.machin
 myx/mdci-packages-myx/setup.feature-local-ai/		git@github.com:myx/mdci.setup.feature-local-ai.git
 myx/mdci-packages-myx/setup.feature-lancedb/		git@github.com:myx/mdci.setup.feature-lancedb.git
 
-# proposed: every project this list covers already has a repository; no row added
+# proposed: projects with no repository today, appended by the git-debt investigation
+myx/mdci-packages-myx/setup.machine-elasticsearch/		git@github.com:myx/mdci.setup.machine-elasticsearch.git
+myx/mdci-packages-myx/setup.machine-l6route-minimal/		git@github.com:myx/mdci.setup.machine-l6route-minimal.git
+myx/mdci-packages-myx/setup.feature-elasticsearch/		git@github.com:myx/mdci.setup.feature-elasticsearch.git
